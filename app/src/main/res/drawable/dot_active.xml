@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    dot_active.xml — Pastille verte indiquant que la bibliothèque native
+    est chargée et active. Rappel visuel inspiré des indicateurs de statut
+    des terminaux et outils DevOps.
+-->
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="oval">
+    <solid android:color="#58D68D"/>
+</shape>

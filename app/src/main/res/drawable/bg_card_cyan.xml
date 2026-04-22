@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    bg_card_cyan.xml — Fond pour les cartes de manipulation de texte
+    Accent cyan pour les opérations sur les chaînes de caractères.
+-->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape android:shape="rectangle">
+            <solid android:color="#161B22"/>
+            <corners android:radius="8dp"/>
+        </shape>
+    </item>
+    <item android:right="999dp">
+        <shape android:shape="rectangle">
+            <solid android:color="#22D3EE"/>
+            <corners android:topLeftRadius="8dp" android:bottomLeftRadius="8dp"/>
+        </shape>
+    </item>
+</layer-list>

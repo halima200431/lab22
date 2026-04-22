@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    bg_card_green.xml — Fond pour les cartes "succès natif"
+    Bord gauche vert vif pour rappel visuel du signal OK côté C++.
+    Le fond sombre s'intègre au thème terminal général.
+-->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Fond principal de la carte -->
+    <item>
+        <shape android:shape="rectangle">
+            <solid android:color="#161B22"/>
+            <corners android:radius="8dp"/>
+        </shape>
+    </item>
+    <!-- Bordure gauche colorée (accent vert) -->
+    <item android:right="999dp">
+        <shape android:shape="rectangle">
+            <solid android:color="#58D68D"/>
+            <corners android:topLeftRadius="8dp" android:bottomLeftRadius="8dp"/>
+        </shape>
+    </item>
+</layer-list>

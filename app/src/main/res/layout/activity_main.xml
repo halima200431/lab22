@@ -1,0 +1,171 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#0D1117"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:background="@drawable/bg_header"
+            android:padding="14dp"
+            android:layout_marginBottom="24dp">
+
+            <View
+                android:layout_width="10dp"
+                android:layout_height="10dp"
+                android:background="@drawable/dot_active"
+                android:layout_gravity="center_vertical"
+                android:layout_marginEnd="10dp"/>
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="@string/lib_name"
+                android:fontFamily="monospace"
+                android:textSize="15sp"
+                android:textColor="#58D68D"
+                android:textStyle="bold"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/jni_api"
+                android:fontFamily="monospace"
+                android:textSize="11sp"
+                android:textColor="#8B949E"
+                android:layout_gravity="center_vertical"/>
+        </LinearLayout>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/title_demo"
+            android:textSize="28sp"
+            android:textColor="#E6EDF3"
+            android:textStyle="bold"
+            android:fontFamily="sans-serif-condensed"
+            android:letterSpacing="0.08"
+            android:layout_marginBottom="4dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/subtitle_demo"
+            android:textSize="13sp"
+            android:textColor="#8B949E"
+            android:fontFamily="monospace"
+            android:layout_marginBottom="28dp"/>
+
+        <View
+            android:layout_width="48dp"
+            android:layout_height="2dp"
+            android:background="#22D3EE"
+            android:layout_marginBottom="28dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/method_hello"
+            android:fontFamily="monospace"
+            android:textSize="11sp"
+            android:textColor="#58A6FF"
+            android:layout_marginBottom="6dp"/>
+
+        <TextView
+            android:id="@+id/tvHello"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/bg_card_green"
+            android:padding="16dp"
+            android:text="@string/loading"
+            android:fontFamily="monospace"
+            android:textSize="14sp"
+            android:textColor="#D2F9E4"
+            android:layout_marginBottom="24dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/method_fact"
+            android:fontFamily="monospace"
+            android:textSize="11sp"
+            android:textColor="#58A6FF"
+            android:layout_marginBottom="6dp"/>
+
+        <TextView
+            android:id="@+id/tvFact"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/bg_card_amber"
+            android:padding="16dp"
+            android:text="@string/calculating"
+            android:fontFamily="monospace"
+            android:textSize="14sp"
+            android:textColor="#FFF3CD"
+            android:layout_marginBottom="24dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/method_reverse"
+            android:fontFamily="monospace"
+            android:textSize="11sp"
+            android:textColor="#58A6FF"
+            android:layout_marginBottom="6dp"/>
+
+        <TextView
+            android:id="@+id/tvReverse"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/bg_card_cyan"
+            android:padding="16dp"
+            android:text="@string/reversing"
+            android:fontFamily="monospace"
+            android:textSize="14sp"
+            android:textColor="#CFFAFE"
+            android:layout_marginBottom="24dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/method_array"
+            android:fontFamily="monospace"
+            android:textSize="11sp"
+            android:textColor="#58A6FF"
+            android:layout_marginBottom="6dp"/>
+
+        <TextView
+            android:id="@+id/tvArray"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/bg_card_purple"
+            android:padding="16dp"
+            android:text="@string/summing"
+            android:fontFamily="monospace"
+            android:textSize="14sp"
+            android:textColor="#EDE9FE"
+            android:layout_marginBottom="32dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/footer_info"
+            android:fontFamily="monospace"
+            android:textSize="11sp"
+            android:textColor="#3D4249"
+            android:gravity="center"
+            android:layout_marginBottom="8dp"/>
+
+    </LinearLayout>
+</ScrollView>
